@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Formulario para Torneo de VideoJuegos</title>
+</head>
+
+<body>
+    <h1 style="text-align:center">Formulario para Toreno de VideoJuegos</h1>
+    
+    <br>
+
+    <form action="Formulario.html" method="GET">
+        <table border="1" style="margin: 0 auto;">
+        
+            <tr>
+                <th>
+                    <label for="nombre">Nombre del Jugador:</label>
+                </th>
+
+                <td>
+                    <input type="text"id="nombre" name="nombre" required minlength="3" maxlength="15" >
+                </td>
+            </tr>
+
+            <tr>
+                <th>
+                    <label for="correo"></label>Correo Electrónico:</label>
+                </th>
+
+                <td>
+                    <input type="email" id="correo" name="correo" required>
+                </td>
+            </tr>
+
+            <tr>
+                <th>
+                    <label for="edad">Edad</label>
+                </th>
+
+                <td>
+                    <input type="number" id="edad" name="edad" required min="12" max="40">
+                </td>
+            </tr>
+
+            <tr>
+                <th>
+                    <label for="nickname"> Nickname en el Juego:</label>
+                </th>
+
+                <td>
+                    <input type="text" id="nickname" name="nickname" pattern="[A-Za-z0-9]+" title="Solo letras y números" required>
+                </td>
+            </tr>
+
+            <tr>
+                <th>
+                    <label for="categoria">Cátegoría:</label>
+                </th>
+
+                <td>
+                    <input type="radio" id="principiante" name="categoria" value="principiante" required>
+
+                    <label for="principiante">Principiante</label>
+
+                    <input type="radio" id="intermedio" name="categoria" value="intermedio">
+
+                    <label for="intermedio">Intermedio</label>
+
+                    <input type="radio" id="experto" name="categoria" value="experto" >
+
+                    <label for="experto">Experto</label>
+                </td>
+            </tr>
+
+            <tr>
+                <th>
+                    <label for="juego"> Juego Favoritos:</label>
+                </th>
+
+
+                <td>
+                    <input type="checkbox" id="fifa" name="juegos_favoritos[]" value="FIFA">
+
+                    <label for="fifa">FIFA</label>
+
+                    <input type="checkbox" id="minecraft" name="juegos_favoritos[]" value="Minecraft">
+
+                    <label for="minecraft">Minecraft</label>                    
+
+                    <input type="checkbox" id="lol" name="juegos_favoritos[]" value="LoL">
+
+                    <label for="lol">LoL</label>
+                </td>
+            </tr>
+
+            <tr>
+                <th>
+                    <label for="fecha_inscripcion">Fecha de Inscripción:</label>
+                </th>
+
+                <td>
+                    <input type="date" id="fecha_inscripcion" name="fecha_inscripcion" required>
+                </td>
+            </tr>
+                
+            <tr>
+                <td colspan="2" style="text-align:center;">
+                    <button type="submit">Submit</button>
+                    <button type="reset">Reset</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
